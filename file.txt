@@ -3,4 +3,10 @@ B
 C
 X
 Y
+<<<<<<< HEAD
 G
+=======
+E
+F
+>>>>>>> feature
+H
